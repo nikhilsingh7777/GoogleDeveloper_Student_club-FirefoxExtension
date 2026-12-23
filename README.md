@@ -1,4 +1,4 @@
-# Custom Input Box Firefox Extension 🎉
+# Custom Input Box Firefox Extension 
 *Bring your input box where you want it—smart, synced, and seamless.*
 ## Overview
 **Custom Input Box Everywhere** is a Firefox browser extension designed to revolutionize how you interact with text input fields on the web. Tired of scrolling to find input boxes stuck at the bottom of a page? This extension brings the input box to you—either as a header bar or a central popup—ensuring a focus-friendly typing experience. Built for the **GDSC Summer '25** project, this extension combines innovative UX design with powerful functionality, including two modes: **Habit Mode** for seamless input syncing and **Advanced Mode** for AI-powered CSS customization.
